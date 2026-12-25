@@ -195,7 +195,7 @@ body[data-mode="compact"] #dock{gap:5px;padding:7px 8px;border-radius:21px}
 @media(max-width:430px){.key{font-size:14px;height:42px}.key.mod{font-size:10.5px}#kb{gap:4px}.krow{gap:4px}#base{padding-left:8px;padding-right:8px}#hinge{margin-left:-8px;margin-right:-8px}.key small{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
-</head>
+<style>/* Duo right rail clearance 2026-12-25 */@media (min-width:430px) and (max-width:1180px){#menubar{padding-right:98px!important}#deskIcons{right:100px!important}#dockWrap{right:88px!important}}</style></head>
 <body data-mode="unfolded">
 <div id="screen">
  <section id="desktop" aria-label="데스크톱">
